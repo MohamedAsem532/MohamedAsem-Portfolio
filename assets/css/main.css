@@ -12,8 +12,8 @@
 :root {
   --background-color: #1f1f1f; /* Background color for the entire website, including individual sections */
   --default-color: #ffffff; /* Default color used for the majority of the text content across the entire website */
-  --heading-color: #d6b9a2; /* Color for headings, subheadings and title throughout the website */
-  --accent-color: #efd9c7; /* Accent color that represents your brand on the website. It's used for buttons, links, and other elements that need to stand out */
+  --heading-color: #eec4a0; /* Color for headings, subheadings and title throughout the website */
+  --accent-color: #f8e2d1; /* Accent color that represents your brand on the website. It's used for buttons, links, and other elements that need to stand out */
   --surface-color: #232323; /* The surface color is used as a background of boxed elements within sections, such as cards, icon boxes, or other elements that require a visual separation from the global background. */
   --contrast-color: #310606; /* Contrast color for text, ensuring readability against backgrounds of accent, heading, or default colors. */
 }
@@ -1621,6 +1621,7 @@ section,
   justify-content: center;
   background-color: var(--background-color);
   border-radius: 10%;
+  border: none;
   font-size: 10px;
   transition: 0.3s;
 }
@@ -2370,7 +2371,7 @@ section,
 
 .portfolio-details .portfolio-description .features .feature-item i {
   font-size: 32px;
-  color: var(--accent-color);
+  color: #EEC5A0;
   margin-bottom: 20px;
   display: inline-block;
 }
