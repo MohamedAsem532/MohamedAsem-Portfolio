@@ -1185,9 +1185,6 @@ section,
 .stats .stats-item:hover .icon-wrapper {
   transform: scale(1.1);
 }
-.stats .stats-item:hover .purecounter{
-  color: var(--accent-color)
-}
 
 .stats .stats-item:nth-child(1) .icon-wrapper {
   background-color: color-mix(in srgb, var(--accent-color), transparent 85%);
@@ -1302,10 +1299,6 @@ section,
   color: var(--default-color);
   font-weight: 600;
 }
-.skills .skill-box:hover h4 {
-  color: var(--accent-color);
-}
-
 .skills .skill-box .skill-tooltip {
   font-size: 14px;
   color: color-mix(in srgb, var(--default-color), transparent 30%);
