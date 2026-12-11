@@ -735,6 +735,7 @@ section,
   background: color-mix(in srgb, var(--accent-color), transparent 90%);
   border-radius: 30px;
   z-index: 1;
+
 }
 
 .hero .hero-visual .profile-container .profile-image {
@@ -744,6 +745,31 @@ section,
   object-fit: cover;
   border-radius: 30px;
   z-index: 2;
+  animation: throwCard 1.1s 1s both;
+}
+@keyframes throwCard {
+  0% {
+    opacity: 0;
+    transform: translate(140px, -650px) rotate(40deg) scale(1.5);
+  }
+  15% {
+    opacity: 1;
+  }
+  58% {
+    /* first touch down, slightly over-rotated */
+    transform: translate(0, 0) rotate(-9deg) scale(0.95);
+  }
+  74% {
+    /* bounce back the other way */
+    transform: translate(0, -14px) rotate(4deg) scale(1.02);
+  }
+  88% {
+    transform: translate(0, 0) rotate(-1.5deg) scale(0.995);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(0, 0) rotate(0deg) scale(1);
+  }
 }
 
 @keyframes float {
@@ -855,6 +881,15 @@ section,
   border: 1px solid color-mix(in srgb, var(--accent-color), transparent 90%);
   position: relative;
   overflow: hidden;
+}
+.about .profile-card:hover {
+     box-shadow: 
+    0 0 5px var(--accent-color),
+    0 0 15px var(--accent-color),
+    0 0 20px var(--accent-color);
+
+  transform: translateY(-5px);
+  transition: 0.3s ease;
 }
 
 .about .profile-card::before {
@@ -1291,7 +1326,16 @@ section,
 }
 .skills-group-title{
     color: var(--accent-color);
-
+    position: relative;
+}
+.skills-group-title::after{
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  background-color: var(--accent-color);
+  width: 60px;
+  height: 1px;
 }
 .skills .skill-box h4 {
   font-size: 18px;
